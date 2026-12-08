@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261208-r28",
- "tag": "clean-52-candidate-20261208-r28",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261208-r28",
+ "release": "clean-52-candidate-20261209-r29",
+ "tag": "clean-52-candidate-20261209-r29",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261209-r29",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10252814,
-   "sha256": "73b5ad30b3134bd05e922586095a4480c10a06f29911c6ee1f1dbefde017b2a3"
+   "bytes": 10260370,
+   "sha256": "27511a3ffabfbd233d38b96663bca9c8e121598bad7ad1f0f656f59199f3e4a8"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10252813,
-   "sha256": "926a246a0b21a7c490f3ede229b323222ebd68cd60d5c2c4ff3960e58623df90"
+   "bytes": 10260369,
+   "sha256": "6ef54fc6f22370a002347ce23385513fa1075e74f7cd170cf612423049795e48"
   }
  ],
- "summary": "Online firmware updates, steady service memory, second DNS field, NextDNS health check, TCPMSS fix, persistent WAN/DSL event log, quieter logs."
+ "summary": "Kernel Log with time stamps and known boot messages hidden, System Log without kernel lines, boot clock fixes, clear session-expired message."
 }

@@ -1,14 +1,14 @@
 Package: hg633-nextdns
-Version: 1.1795852767.ae25b1a0c09b
+Version: 1.1796762631.2af638f00a46
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-doh (>= 1), hg633-network (>= 1)
 Description: NextDNS profiles. Per-device NextDNS profiles over DoH with health-checked fallback to the router DNS. Add-on, adapted from hg633-nextdns 1.0.0-4.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-nextdns-1.1795852767.ae25b1a0c09b/hg633-nextdns_1.1795852767.ae25b1a0c09b_arm.ipk
-Size: 15484
-SHA256sum: a7dd4e55124ed5df90cae1a463bbf003fab015c7f149ff941ffb245cf2fddd80
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-nextdns-1.1796762631.2af638f00a46/hg633-nextdns_1.1796762631.2af638f00a46_arm.ipk
+Size: 15572
+SHA256sum: f0e5f9cf55b9a48a92210aa57673ff24d324a0ced06a8732b64bd4a70fc90856
 
 Package: hg633-gecikme-haritasi
 Version: 1.1795852767.b128f695d118

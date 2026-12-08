@@ -1,38 +1,38 @@
 Package: hg633-core
-Version: 1.1795852569.56b3c55a618d
+Version: 1.1796759352.7839e506a3c0
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Essential: yes
 Description: LuCI & shared services. LuCI theme, management interface, settings and signed package manager.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1795852569.56b3c55a618d/hg633-core_1.1795852569.56b3c55a618d_arm.ipk
-Size: 815260
-SHA256sum: bd27590bcacb696daade9114d4209291a732a595584f8c7ce1413422a8c548aa
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1796759352.7839e506a3c0/hg633-core_1.1796759352.7839e506a3c0_arm.ipk
+Size: 819704
+SHA256sum: 5bab7f844aae3f57a3ef7aa0d68cf2592381d71be078819ae8eb1cb92b69ea23
 
 Package: hg633-network
-Version: 1.1795852569.b2aa975f2d5e
+Version: 1.1796759352.a531fdeeaa9f
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1)
 Description: Network & Firewall. WAN, LAN, firewall, MSS, offload and network diagnostics.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-network-1.1795852569.b2aa975f2d5e/hg633-network_1.1795852569.b2aa975f2d5e_arm.ipk
-Size: 505102
-SHA256sum: a73cc10415dbace7dc790076646d2e51c4f80ce285faf4c5543abf7c52e893b2
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-network-1.1796759352.a531fdeeaa9f/hg633-network_1.1796759352.a531fdeeaa9f_arm.ipk
+Size: 506190
+SHA256sum: 0ef8bbb5ddaef22b9ecf0c47b49c405cb8563502e94ce9ed9d7d8738d3421500
 
 Package: hg633-wifi
-Version: 1.1795808938.a667689cd352
+Version: 1.1796759352.39f713df4583
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: Wi-Fi. Radio configuration and factory-key reader; personal RF calibration is preserved.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-wifi-1.1795808938.a667689cd352/hg633-wifi_1.1795808938.a667689cd352_arm.ipk
-Size: 42686
-SHA256sum: 4cb7e9e5b65c3f61d18413e58d3c9f8b6b5e6c2726b3869d2b12be5c7dcb300f
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-wifi-1.1796759352.39f713df4583/hg633-wifi_1.1796759352.39f713df4583_arm.ipk
+Size: 42702
+SHA256sum: 33463b58a22462ced87416d96bc415cceb9f2b015b6685528d0cf90588b139ee
 
 Package: hg633-dsl
 Version: 1.1795852569.145d906bd220
@@ -47,50 +47,50 @@ Size: 39822
 SHA256sum: 400842c935c6d822b5d7fac4b4af910f1c5a06e890f6134c74867990613da44e
 
 Package: hg633-sqm
-Version: 1.1793802322.e8eaa296ccb6
+Version: 1.1796759352.b312cc92e4bd
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: SQM QoS. SQM interface, traffic-control tools and matching scheduler modules.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-sqm-1.1793802322.e8eaa296ccb6/hg633-sqm_1.1793802322.e8eaa296ccb6_arm.ipk
-Size: 203478
-SHA256sum: 365c661a8c629ac47a5b6acfc9900b4d4e9234e56efa005cb19dda7c864e6833
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-sqm-1.1796759352.b312cc92e4bd/hg633-sqm_1.1796759352.b312cc92e4bd_arm.ipk
+Size: 203466
+SHA256sum: 42006f21df3eceac4dcf440c2aa0b5ddf9b4ced6764361b401cb8cc5c71fb8f2
 
 Package: hg633-zapret
-Version: 1.1793941153.45e4f0bbeaa3
+Version: 1.1796759352.d7fd2411285e
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: Zapret. DPI service, interface, engine, immutable fake packets and matching queue modules.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-zapret-1.1793941153.45e4f0bbeaa3/hg633-zapret_1.1793941153.45e4f0bbeaa3_arm.ipk
-Size: 194034
-SHA256sum: 2c0b6226e6fcc732415a7642071e616203d75b581b74e4468d1446b8794b576b
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-zapret-1.1796759352.d7fd2411285e/hg633-zapret_1.1796759352.d7fd2411285e_arm.ipk
+Size: 194024
+SHA256sum: a832a291f77848a0544dc3d82e9a57ea53e42412b97a427e0b942643be67df50
 
 Package: hg633-doh
-Version: 1.1795808938.d2a700b048b5
+Version: 1.1796759352.fc19fef89561
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: DNS over HTTPS. Encrypted DNS interface, resolver engine, entropy helper and certificate bundle.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-doh-1.1795808938.d2a700b048b5/hg633-doh_1.1795808938.d2a700b048b5_arm.ipk
-Size: 846940
-SHA256sum: 6d0df5644a2ca5a793193f777ed19359139b1c5bc2034dbca8c6e589d58a6e28
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-doh-1.1796759352.fc19fef89561/hg633-doh_1.1796759352.fc19fef89561_arm.ipk
+Size: 846930
+SHA256sum: 377fd27d9f80144814663acfbed03d80fb860518037b57723dcba89ff7a151f9
 
 Package: hg633-system
-Version: 1.1795852569.0f56eab4341d
+Version: 1.1796759352.cf256269a341
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: System tools. Logs, clock/NTP, temperature, LEDs, buttons and USB tools.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1795852569.0f56eab4341d/hg633-system_1.1795852569.0f56eab4341d_arm.ipk
-Size: 20474
-SHA256sum: f329ef51ba7b65c782010ab18b69cdbf082ba5aa7c57f332be9524b93e86cd4d
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1796759352.cf256269a341/hg633-system_1.1796759352.cf256269a341_arm.ipk
+Size: 22490
+SHA256sum: 8228bb37d1929f61b38c0e1e39824d1d91c9ef9af6763619e81e158d315e6b8f
 

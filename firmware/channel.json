@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261209-r31",
- "tag": "clean-52-candidate-20261209-r31",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261209-r31",
+ "release": "clean-52-candidate-20261210-r32",
+ "tag": "clean-52-candidate-20261210-r32",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261210-r32",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10292231,
-   "sha256": "e22a92b6892f2365e62a2813eb2cd36b81a9dacefc91e97e1f5ac1a221d61630"
+   "bytes": 10308543,
+   "sha256": "706b289941d4b8980adad645a44e5f60eeec56c5b2c1627d3790259b5d52528a"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10292230,
-   "sha256": "ca80018951bdd6c0967521e2fa9197d3fc31c69e8d54fb31beafd5def922d5ff"
+   "bytes": 10308542,
+   "sha256": "14ded49e79c211b8be0c8330c9e1d2c72f95882cdb33ca7221ca406f27e31ccf"
   }
  ],
- "summary": "USB disks mount again; new optional USB storage add-on (r31+); guest Wi-Fi uses 802.11n/ac instead of 54 Mbps; Kernel Log without driver ^M lines; WAN cable pulls are logged."
+ "summary": "Software page shows and installs package and add-on updates; daily package check; optional automatic updates at a chosen hour (off by default); add-ons that need no firmware update."
 }

@@ -1,14 +1,14 @@
 Package: hg633-core
-Version: 1.1796843975.4e67bb9879c0
+Version: 1.1796850144.d3a568dcf3f2
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Essential: yes
 Description: LuCI & shared services. LuCI theme, management interface, settings and signed package manager.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1796843975.4e67bb9879c0/hg633-core_1.1796843975.4e67bb9879c0_arm.ipk
-Size: 821350
-SHA256sum: afbbe02836d1ca6622a1c30f1a3fa9ad4f69a6d6d284f992d48e77e3c72308c5
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1796850144.d3a568dcf3f2/hg633-core_1.1796850144.d3a568dcf3f2_arm.ipk
+Size: 824412
+SHA256sum: ed832305067cf5481ef0c95ee3e751e0039b4d5bdb8b972774436dca523d1869
 
 Package: hg633-network
 Version: 1.1796827137.11f1ab738b52
@@ -83,14 +83,14 @@ Size: 846930
 SHA256sum: 377fd27d9f80144814663acfbed03d80fb860518037b57723dcba89ff7a151f9
 
 Package: hg633-system
-Version: 1.1796843975.f2dd9040dcc2
+Version: 1.1796850144.52e5c68f8b28
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: System tools. Logs, clock/NTP, temperature, LEDs, buttons and USB tools.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1796843975.f2dd9040dcc2/hg633-system_1.1796843975.f2dd9040dcc2_arm.ipk
-Size: 25776
-SHA256sum: 4490c64e7bd49ee8f7e10043819964b401a711605dbb732ccfd7bf8636991aae
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1796850144.52e5c68f8b28/hg633-system_1.1796850144.52e5c68f8b28_arm.ipk
+Size: 26298
+SHA256sum: 8d8af1c2966564712fdb92e8f69e9d9917c9a615c336741027b80515c83abf68
 

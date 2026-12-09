@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261210-r32",
- "tag": "clean-52-candidate-20261210-r32",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261210-r32",
+ "release": "clean-52-candidate-20261210-r33",
+ "tag": "clean-52-candidate-20261210-r33",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261210-r33",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10308543,
-   "sha256": "706b289941d4b8980adad645a44e5f60eeec56c5b2c1627d3790259b5d52528a"
+   "bytes": 10308897,
+   "sha256": "8addc89a084579329fc9e7005cbfb87dcc07ed081a84a86cae8ffea8ff61575a"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10308542,
-   "sha256": "14ded49e79c211b8be0c8330c9e1d2c72f95882cdb33ca7221ca406f27e31ccf"
+   "bytes": 10308896,
+   "sha256": "4756473a4fcc251f191671d8bfa3cc4363a8d81cdfe6dc7a3e548bf7ca2c6ca4"
   }
  ],
- "summary": "Software page shows and installs package and add-on updates; daily package check; optional automatic updates at a chosen hour (off by default); add-ons that need no firmware update."
+ "summary": "Fixes Zapret not starting after firmware updates (nfqws execute bit)."
 }

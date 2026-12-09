@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261209-r30",
- "tag": "clean-52-candidate-20261209-r30",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261209-r30",
+ "release": "clean-52-candidate-20261209-r31",
+ "tag": "clean-52-candidate-20261209-r31",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261209-r31",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10290108,
-   "sha256": "6f3fecfa4bcf57f0e10d216bb686708e7a3d2780fe8bce7931191d5499458bec"
+   "bytes": 10292231,
+   "sha256": "e22a92b6892f2365e62a2813eb2cd36b81a9dacefc91e97e1f5ac1a221d61630"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10290107,
-   "sha256": "3dc6325c8661b5c6518506d0499d5ac6b0a5ec90c027cb083c60290f63ecb247"
+   "bytes": 10292230,
+   "sha256": "ca80018951bdd6c0967521e2fa9197d3fc31c69e8d54fb31beafd5def922d5ff"
   }
  ],
- "summary": "Guest Wi-Fi, working WAN IPv6 (off by default), Zapret IPv6, authoritative LAN DHCP, Turkish text fixes."
+ "summary": "USB disks mount again; new optional USB storage add-on (r31+); guest Wi-Fi uses 802.11n/ac instead of 54 Mbps; Kernel Log without driver ^M lines; WAN cable pulls are logged."
 }

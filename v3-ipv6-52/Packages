@@ -59,16 +59,16 @@ Size: 203466
 SHA256sum: 42006f21df3eceac4dcf440c2aa0b5ddf9b4ced6764361b401cb8cc5c71fb8f2
 
 Package: hg633-zapret
-Version: 1.1796827137.53e8b224e767
+Version: 1.1796853647.4626dd3b2dd6
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: Zapret. DPI service, interface, engine, immutable fake packets and matching queue modules.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-zapret-1.1796827137.53e8b224e767/hg633-zapret_1.1796827137.53e8b224e767_arm.ipk
-Size: 194078
-SHA256sum: 92b742de08e86cb26b83858236849e36658a9c1cf1097b6cdb43dec557a79bd9
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-zapret-1.1796853647.4626dd3b2dd6/hg633-zapret_1.1796853647.4626dd3b2dd6_arm.ipk
+Size: 194210
+SHA256sum: 978e011da97c99b70ae2598cd92b59b1aaf01b9a27ed665db0bf2ccac50e4abb
 
 Package: hg633-doh
 Version: 1.1796759352.fc19fef89561

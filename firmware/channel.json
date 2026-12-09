@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261209-r29",
- "tag": "clean-52-candidate-20261209-r29",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261209-r29",
+ "release": "clean-52-candidate-20261209-r30",
+ "tag": "clean-52-candidate-20261209-r30",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261209-r30",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10260370,
-   "sha256": "27511a3ffabfbd233d38b96663bca9c8e121598bad7ad1f0f656f59199f3e4a8"
+   "bytes": 10290108,
+   "sha256": "6f3fecfa4bcf57f0e10d216bb686708e7a3d2780fe8bce7931191d5499458bec"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10260369,
-   "sha256": "6ef54fc6f22370a002347ce23385513fa1075e74f7cd170cf612423049795e48"
+   "bytes": 10290107,
+   "sha256": "3dc6325c8661b5c6518506d0499d5ac6b0a5ec90c027cb083c60290f63ecb247"
   }
  ],
- "summary": "Kernel Log with time stamps and known boot messages hidden, System Log without kernel lines, boot clock fixes, clear session-expired message."
+ "summary": "Guest Wi-Fi, working WAN IPv6 (off by default), Zapret IPv6, authoritative LAN DHCP, Turkish text fixes."
 }

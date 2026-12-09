@@ -11,16 +11,16 @@ Size: 15572
 SHA256sum: f0e5f9cf55b9a48a92210aa57673ff24d324a0ced06a8732b64bd4a70fc90856
 
 Package: hg633-gecikme-haritasi
-Version: 1.1795852767.b128f695d118
+Version: 1.1796830233.66c2d542bb9e
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-doh (>= 1), hg633-network (>= 1)
 Description: Gecikme Haritasi. Gecikmeharitasi.net latency/route analysis with an optional probe service (off by default). Add-on, adapted from 3.1.5-2.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-gecikme-haritasi-1.1795852767.b128f695d118/hg633-gecikme-haritasi_1.1795852767.b128f695d118_arm.ipk
-Size: 647356
-SHA256sum: f2a2a02c7a3c9115522e807f3a97ec21d11e5aea9fa514b82fe39b31856bd00a
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-gecikme-haritasi-1.1796830233.66c2d542bb9e/hg633-gecikme-haritasi_1.1796830233.66c2d542bb9e_arm.ipk
+Size: 647390
+SHA256sum: 376c54b323ac836f13c16ef3f98a49a9c468da3cd40ec96e16224f59749fb6d6
 
 Package: hg633-cloudflared
 Version: 1.1795852767.c5abfa570e5a

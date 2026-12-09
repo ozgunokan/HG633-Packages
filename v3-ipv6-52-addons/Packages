@@ -23,14 +23,26 @@ Size: 647390
 SHA256sum: 376c54b323ac836f13c16ef3f98a49a9c468da3cd40ec96e16224f59749fb6d6
 
 Package: hg633-cloudflared
-Version: 1.1795852767.c5abfa570e5a
+Version: 1.1796844731.1e3d916ac33e
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-doh (>= 1), hg633-network (>= 1)
 Description: Cloudflare Tunnel. Cloudflare Tunnel connector (cloudflared 2026.11.2, HTTP/2) for access without open ports. Refuses to run while root has no password.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-cloudflared-1.1795852767.c5abfa570e5a/hg633-cloudflared_1.1795852767.c5abfa570e5a_arm.ipk
-Size: 9466776
-SHA256sum: f9b31468e4e158a54a50cbaa6d88235bf8008c544efa403cc32bacc5b4ef2445
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-cloudflared-1.1796844731.1e3d916ac33e/hg633-cloudflared_1.1796844731.1e3d916ac33e_arm.ipk
+Size: 9467074
+SHA256sum: 61353eb7bf57e825860bf19a87c2efce63d4393aec45a7058683c496d54d58c5
+
+Package: hg633-usb-storage
+Version: 1.1796844731.b3c882e79db8
+Architecture: arm
+Maintainer: HG633 Port maintainers
+Section: net
+Priority: optional
+Depends: hg633-core (>= 1), hg633-network (>= 1)
+Description: USB storage. File manager, safe removal and an optional LAN share (port 8000) for USB disks (FAT32/ext2/ext3). Nothing on the disk is executed.
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-usb-storage-1.1796844731.b3c882e79db8/hg633-usb-storage_1.1796844731.b3c882e79db8_arm.ipk
+Size: 16326
+SHA256sum: 52d45e95d01e6e4ad0b1ccd32fc8d9c85273aa1c120145a08f312ec69338a375
 

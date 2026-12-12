@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261210-r33",
- "tag": "clean-52-candidate-20261210-r33",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261210-r33",
+ "release": "clean-52-candidate-20261212-r35",
+ "tag": "clean-52-candidate-20261212-r35",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261212-r35",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10308897,
-   "sha256": "8addc89a084579329fc9e7005cbfb87dcc07ed081a84a86cae8ffea8ff61575a"
+   "bytes": 10324881,
+   "sha256": "e5d8d8d45bfb53880e117e77038c4519c5b1616014c4a179727ca9d2cde6ab1c"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10308896,
-   "sha256": "4756473a4fcc251f191671d8bfa3cc4363a8d81cdfe6dc7a3e548bf7ca2c6ca4"
+   "bytes": 10324880,
+   "sha256": "7a6613887b8a994174127f213e17ed3334f8266df0e534f142308656e2ae4478"
   }
  ],
- "summary": "Fixes Zapret not starting after firmware updates (nfqws execute bit)."
+ "summary": "OpenWrt companion API for luci-app-hg633; DSL bridge management VLAN, SNR target in bridge mode and browser clock (r34 changes)."
 }

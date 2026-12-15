@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261215-r37",
- "tag": "clean-52-candidate-20261215-r37",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261215-r37",
+ "release": "clean-52-candidate-20261215-r38",
+ "tag": "clean-52-candidate-20261215-r38",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261215-r38",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10333796,
-   "sha256": "36c7fbfc0f3b180aaa272e3704d6714e8906cad42a70d2243fb7196a4f567794"
+   "bytes": 10337395,
+   "sha256": "6d4f20006f60510e4c108ccbcb3610e974053f806e3032256ef1e370f1aff0c2"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10333795,
-   "sha256": "4dec942a186790f46863f22ebe34a155bfb713ccd2da4668335c3e3be2e78201"
+   "bytes": 10337394,
+   "sha256": "b250a12d07adf7b1d5b91524be5abdd580f90b1b7695edce3368d3723e0d17a3"
   }
  ],
- "summary": "Tailscale add-on support (reach the modem and optionally the home network from anywhere, exit node), DSL bridge mode on the Overview page, new LED effects and Home network add-ons (r36 changes included)."
+ "summary": "Keeps the NTP log small (it filled RAM in DSL bridge mode), labels the DSL runtime folders, and the Unsaved changes window shows an apply that is still running (5 GHz DFS radar check) and clears an abandoned one."
 }

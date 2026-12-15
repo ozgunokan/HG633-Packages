@@ -30,3 +30,7 @@ The separately signed `v3-ipv6-52` channel contains eight individual packages fo
 ## Optional add-ons (#52)
 
 The separately signed `v3-ipv6-52-addons` channel holds optional add-ons that System > Software lists from core r16 on. They are not part of the firmware and are confined to their own files.
+
+## Catalog-defined add-ons (#52, r32+)
+
+The separately signed `v3-ipv6-52-extra` channel holds add-ons defined by the catalog itself (hg633-addon-*), listed by firmware r32 and later. Their files are confined to paths derived from the add-on name.

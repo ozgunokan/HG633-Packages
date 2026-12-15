@@ -1,0 +1,24 @@
+Package: hg633-addon-home-panel
+Version: 1.1797340280.6570dc417795
+Architecture: arm
+Maintainer: HG633 Port maintainers
+Section: net
+Priority: optional
+Depends: hg633-core (>= 1)
+Description: Home network panel. One page for the home network: WAN state and live speed, 24 hour / 7 day traffic, LAN clients with signal and details, Internet block per device, Wi-Fi radios, Ethernet ports, CPU, memory and temperature.
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-home-panel-1.1797340280.6570dc417795/hg633-addon-home-panel_1.1797340280.6570dc417795_arm.ipk
+Size: 16254
+SHA256sum: dcbe061333716a053b4b6fa7cdaa36f8ecbdb4930ec397cc63d062609aab7560
+
+Package: hg633-addon-led-effects
+Version: 1.1797340280.c30943eac860
+Architecture: arm
+Maintainer: HG633 Port maintainers
+Section: net
+Priority: optional
+Depends: hg633-core (>= 1)
+Description: LED effects. Front panel LED patterns: heartbeat, breathe, siren, wave, scanner and SOS. The normal LED status returns when the effect is turned off.
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-led-effects-1.1797340280.c30943eac860/hg633-addon-led-effects_1.1797340280.c30943eac860_arm.ipk
+Size: 4936
+SHA256sum: 1d4acd15089b01fa67580b08f7009a4824d058bd0395a0a51da71b308a241314
+

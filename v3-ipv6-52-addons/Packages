@@ -35,16 +35,16 @@ Size: 9467074
 SHA256sum: 61353eb7bf57e825860bf19a87c2efce63d4393aec45a7058683c496d54d58c5
 
 Package: hg633-tailscale
-Version: 1.1797369302.2950efb79a43
+Version: 1.1797373102.d2492f020713
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: Tailscale. Tailscale 1.106.6 (userspace networking): reach the router and the home network from your tailnet, optional exit node. No open ports.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-tailscale-1.1797369302.2950efb79a43/hg633-tailscale_1.1797369302.2950efb79a43_arm.ipk
-Size: 6654434
-SHA256sum: 3cc91d7b0bd1f9f800052a7e39e83976a8faaf185b991f723d06e877a934481a
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-tailscale-1.1797373102.d2492f020713/hg633-tailscale_1.1797373102.d2492f020713_arm.ipk
+Size: 6654986
+SHA256sum: 444907d42cffece1603d528f0dd6cabd3edb132796ac030792b79086024890fd
 
 Package: hg633-usb-storage
 Version: 1.1796844731.b3c882e79db8

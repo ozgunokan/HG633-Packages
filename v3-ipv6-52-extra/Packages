@@ -1,26 +1,26 @@
 Package: hg633-addon-adblock
-Version: 1.1797355374.f187f5a27dda
+Version: 1.1797369306.2f4fce74a877
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-doh (>= 1)
 Description: Ad blocker. Blocks ads, trackers and malware domains for the home network through the router DNS (HaGeZi, OISD, StevenBlack or AdAway list, daily update, allow and block lists). About 3 MB RAM.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-adblock-1.1797355374.f187f5a27dda/hg633-addon-adblock_1.1797355374.f187f5a27dda_arm.ipk
-Size: 662424
-SHA256sum: b685fe5a187129839cfa944ac1b1553ce5a9954672b1baf20a51553ed3f4c2e8
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-adblock-1.1797369306.2f4fce74a877/hg633-addon-adblock_1.1797369306.2f4fce74a877_arm.ipk
+Size: 662530
+SHA256sum: ae14c1799ffcb9867aa4b26e52fe38a68500290de75ad7dd9a278437e896c82e
 
 Package: hg633-addon-home-panel
-Version: 1.1797340280.6570dc417795
+Version: 1.1797369306.a6ca2da3887d
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1)
 Description: Home network panel. One page for the home network: WAN state and live speed, 24 hour / 7 day traffic, LAN clients with signal and details, Internet block per device, Wi-Fi radios, Ethernet ports, CPU, memory and temperature.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-home-panel-1.1797340280.6570dc417795/hg633-addon-home-panel_1.1797340280.6570dc417795_arm.ipk
-Size: 16254
-SHA256sum: dcbe061333716a053b4b6fa7cdaa36f8ecbdb4930ec397cc63d062609aab7560
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-home-panel-1.1797369306.a6ca2da3887d/hg633-addon-home-panel_1.1797369306.a6ca2da3887d_arm.ipk
+Size: 16526
+SHA256sum: 70438446525f72473b42427d6b464f0baea4e6d369be4736c30cb7095ecc221f
 
 Package: hg633-addon-led-effects
 Version: 1.1797340280.c30943eac860

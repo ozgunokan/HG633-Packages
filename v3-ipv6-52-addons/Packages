@@ -11,16 +11,16 @@ Size: 15572
 SHA256sum: f0e5f9cf55b9a48a92210aa57673ff24d324a0ced06a8732b64bd4a70fc90856
 
 Package: hg633-gecikme-haritasi
-Version: 1.1797355370.64b800c142cf
+Version: 1.1797369302.9b3012feebdc
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-doh (>= 1), hg633-network (>= 1)
 Description: Gecikme Haritasi. Gecikmeharitasi.net latency/route analysis with an optional probe service (off by default). Add-on, adapted from 3.1.5-2.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-gecikme-haritasi-1.1797355370.64b800c142cf/hg633-gecikme-haritasi_1.1797355370.64b800c142cf_arm.ipk
-Size: 649592
-SHA256sum: 13a792172c4ff703f4ebc1d704ec84e701673fd9471932416817cf254e962296
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-gecikme-haritasi-1.1797369302.9b3012feebdc/hg633-gecikme-haritasi_1.1797369302.9b3012feebdc_arm.ipk
+Size: 649466
+SHA256sum: 07998cb8bb31ed8305ecf09781b445ee941c45c800e2e91cda87838f04e5d215
 
 Package: hg633-cloudflared
 Version: 1.1796844731.1e3d916ac33e
@@ -35,16 +35,16 @@ Size: 9467074
 SHA256sum: 61353eb7bf57e825860bf19a87c2efce63d4393aec45a7058683c496d54d58c5
 
 Package: hg633-tailscale
-Version: 1.1797343112.22c347c61278
+Version: 1.1797369302.2950efb79a43
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: Tailscale. Tailscale 1.106.6 (userspace networking): reach the router and the home network from your tailnet, optional exit node. No open ports.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-tailscale-1.1797343112.22c347c61278/hg633-tailscale_1.1797343112.22c347c61278_arm.ipk
-Size: 6654354
-SHA256sum: 62b033a5db1e63a1f04a55d63277cf137b27bddf8274b77c094ca2689e771a60
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-tailscale-1.1797369302.2950efb79a43/hg633-tailscale_1.1797369302.2950efb79a43_arm.ipk
+Size: 6654434
+SHA256sum: 3cc91d7b0bd1f9f800052a7e39e83976a8faaf185b991f723d06e877a934481a
 
 Package: hg633-usb-storage
 Version: 1.1796844731.b3c882e79db8

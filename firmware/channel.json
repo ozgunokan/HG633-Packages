@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261213-r36",
- "tag": "clean-52-candidate-20261213-r36",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261213-r36",
+ "release": "clean-52-candidate-20261215-r37",
+ "tag": "clean-52-candidate-20261215-r37",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261215-r37",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10332753,
-   "sha256": "6134150f42c2c166c01d9a8f159fc70d9493f12550720feeecf50a59e2c680b5"
+   "bytes": 10333796,
+   "sha256": "36c7fbfc0f3b180aaa272e3704d6714e8906cad42a70d2243fb7196a4f567794"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10332752,
-   "sha256": "050021f7b248474ff312ea6ec597aa6c31fa97f9a86397b68b00b3efcb0ff75f"
+   "bytes": 10333795,
+   "sha256": "4dec942a186790f46863f22ebe34a155bfb713ccd2da4668335c3e3be2e78201"
   }
  ],
- "summary": "Companion API 2 for luci-app-hg633: SNR target, WAN/DSL event log, reboot, DSL restart and firmware updates passed on by the OpenWrt router behind the modem (r35 changes included)."
+ "summary": "Tailscale add-on support (reach the modem and optionally the home network from anywhere, exit node), DSL bridge mode on the Overview page, new LED effects and Home network add-ons (r36 changes included)."
 }

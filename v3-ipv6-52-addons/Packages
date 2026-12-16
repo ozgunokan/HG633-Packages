@@ -47,14 +47,14 @@ Size: 6654986
 SHA256sum: 444907d42cffece1603d528f0dd6cabd3edb132796ac030792b79086024890fd
 
 Package: hg633-usb-storage
-Version: 1.1796844731.b3c882e79db8
+Version: 1.1797441135.1439c253655a
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: USB storage. File manager, safe removal and an optional LAN share (port 8000) for USB disks (FAT32/ext2/ext3). Nothing on the disk is executed.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-usb-storage-1.1796844731.b3c882e79db8/hg633-usb-storage_1.1796844731.b3c882e79db8_arm.ipk
-Size: 16326
-SHA256sum: 52d45e95d01e6e4ad0b1ccd32fc8d9c85273aa1c120145a08f312ec69338a375
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-usb-storage-1.1797441135.1439c253655a/hg633-usb-storage_1.1797441135.1439c253655a_arm.ipk
+Size: 19088
+SHA256sum: 79d8a02fde10dd96606f10060a7aff658da16919813a4c32efdc3f1049758f2c
 

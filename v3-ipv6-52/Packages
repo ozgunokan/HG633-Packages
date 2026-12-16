@@ -1,14 +1,14 @@
 Package: hg633-core
-Version: 1.1797369522.4395557cc7b9
+Version: 1.1797441609.98d2aee42359
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Essential: yes
 Description: LuCI & shared services. LuCI theme, management interface, settings and signed package manager.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1797369522.4395557cc7b9/hg633-core_1.1797369522.4395557cc7b9_arm.ipk
-Size: 830352
-SHA256sum: 71d40448c7d370890e05d4929adfaefcea155c5e5bacf690ae9357f0a3ef9f26
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1797441609.98d2aee42359/hg633-core_1.1797441609.98d2aee42359_arm.ipk
+Size: 830742
+SHA256sum: 66132234843dc1dcdec7e64c60833e27b1669d6d14059be6027de22f5dfaae63
 
 Package: hg633-network
 Version: 1.1797066141.2589500752dd
@@ -35,16 +35,16 @@ Size: 46642
 SHA256sum: 60e3d8006121f92d4be7b5e27fef8b6c36f0140385b855bc762638b97538d42f
 
 Package: hg633-dsl
-Version: 1.1797361609.fb9c15d6d392
+Version: 1.1797441609.a8664c451305
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: DSL & SNR. DSL statistics, SNR controls and DSL WAN integration; vendor DSP firmware remains in the base image.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-dsl-1.1797361609.fb9c15d6d392/hg633-dsl_1.1797361609.fb9c15d6d392_arm.ipk
-Size: 40780
-SHA256sum: 6fc0bcf50820ed4e4e78aaa820afe3f4673068837042390d94748ba830e8b457
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-dsl-1.1797441609.a8664c451305/hg633-dsl_1.1797441609.a8664c451305_arm.ipk
+Size: 41884
+SHA256sum: df0e603ff193533a3b68550ac32892b1a76823cbc93c92f67f81436ce495c7a4
 
 Package: hg633-sqm
 Version: 1.1796759352.b312cc92e4bd
@@ -83,14 +83,14 @@ Size: 846930
 SHA256sum: 377fd27d9f80144814663acfbed03d80fb860518037b57723dcba89ff7a151f9
 
 Package: hg633-system
-Version: 1.1797361609.673960fa47db
+Version: 1.1797441609.12b0c9d1fe97
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: System tools. Logs, clock/NTP, temperature, LEDs, buttons and USB tools.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1797361609.673960fa47db/hg633-system_1.1797361609.673960fa47db_arm.ipk
-Size: 26560
-SHA256sum: 55c5350dd2d8093b44ee362dbfd9bc54ead5114b6f241511118c7cd2a7c90eed
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1797441609.12b0c9d1fe97/hg633-system_1.1797441609.12b0c9d1fe97_arm.ipk
+Size: 27060
+SHA256sum: 4a288568ccd154e6916cfad8bb83b505067983133754945275ee15ef1f76f305
 

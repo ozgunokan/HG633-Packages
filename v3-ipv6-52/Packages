@@ -83,14 +83,14 @@ Size: 846930
 SHA256sum: 377fd27d9f80144814663acfbed03d80fb860518037b57723dcba89ff7a151f9
 
 Package: hg633-system
-Version: 1.1797441609.12b0c9d1fe97
+Version: 1.1798051637.e6b3f3e911e4
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: System tools. Logs, clock/NTP, temperature, LEDs, buttons and USB tools.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1797441609.12b0c9d1fe97/hg633-system_1.1797441609.12b0c9d1fe97_arm.ipk
-Size: 27060
-SHA256sum: 4a288568ccd154e6916cfad8bb83b505067983133754945275ee15ef1f76f305
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-system-1.1798051637.e6b3f3e911e4/hg633-system_1.1798051637.e6b3f3e911e4_arm.ipk
+Size: 27682
+SHA256sum: 72e6fe7ad69e3b962e85f7473264347bae22066aa9b2053a08d3fa9c1618299d
 

@@ -1,14 +1,14 @@
 Package: hg633-core
-Version: 1.1798058991.0012f725e8e8
+Version: 1.1798063388.64cd3d0c580e
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Essential: yes
 Description: LuCI & shared services. LuCI theme, management interface, settings and signed package manager.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1798058991.0012f725e8e8/hg633-core_1.1798058991.0012f725e8e8_arm.ipk
-Size: 830826
-SHA256sum: 0c2c1ddbd21ed7989f2e78d03376fd32b88a69f9aad945e4e964a4b4b0e26a80
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1798063388.64cd3d0c580e/hg633-core_1.1798063388.64cd3d0c580e_arm.ipk
+Size: 831224
+SHA256sum: 4e1f6df862f804d05ae5589d343978b7f6bb7a94bc622366f5c53a0555c253ec
 
 Package: hg633-network
 Version: 1.1797066141.2589500752dd

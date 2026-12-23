@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261216-r40",
- "tag": "clean-52-candidate-20261216-r40",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261216-r40",
+ "release": "clean-52-candidate-20261223-r41",
+ "tag": "clean-52-candidate-20261223-r41",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261223-r41",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10343016,
-   "sha256": "56451970005e5b0171c28f0695a2a445dce2a5413180b8f9bf3dfeb67ab25aba"
+   "bytes": 10344584,
+   "sha256": "86a0d31938fb1816d703317d898e84514c5b15639afb8615751b455b36ba3fa1"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10343015,
-   "sha256": "ac92ec797f87c45424dc20d08faed69927c5ee7ceede91edec1b0910e36b26e1"
+   "bytes": 10344583,
+   "sha256": "7456706bf7341aefa3d6ad11073b0acaa23cf42b76c5b96103804005170d84dc"
   }
  ],
- "summary": "DSL CRC/FEC error counters are shown since the start of the sync (the DSL processor clears them every 24 hours)."
+ "summary": "USB disks mount again when files were left in the mount folder or the disk was pulled out while in use."
 }

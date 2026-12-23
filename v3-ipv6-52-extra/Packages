@@ -23,16 +23,16 @@ Size: 16526
 SHA256sum: 70438446525f72473b42427d6b464f0baea4e6d369be4736c30cb7095ecc221f
 
 Package: hg633-addon-htop
-Version: 1.1798054609.8fefc990289d
+Version: 1.1798060084.7082a3da848f
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1)
 Description: htop. Interactive process viewer for the SSH or serial console: sign in as root and run htop. No page in the web interface.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-htop-1.1798054609.8fefc990289d/hg633-addon-htop_1.1798054609.8fefc990289d_arm.ipk
-Size: 224604
-SHA256sum: 0dab1d99b2bf3c0013a5b82072ace79701bafd04044f7c65ef9fd66fdeccd169
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-addon-htop-1.1798060084.7082a3da848f/hg633-addon-htop_1.1798060084.7082a3da848f_arm.ipk
+Size: 225104
+SHA256sum: cd1a57a04a94f3683a84cf3a4eda3458a4020f83b90c7ba41ca76ad5bafdb0d7
 
 Package: hg633-addon-led-effects
 Version: 1.1797340280.c30943eac860

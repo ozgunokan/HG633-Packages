@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261223-r42",
- "tag": "clean-52-candidate-20261223-r42",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261223-r42",
+ "release": "clean-52-candidate-20261224-r43",
+ "tag": "clean-52-candidate-20261224-r43",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261224-r43",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10347873,
-   "sha256": "6368445a3dd8cda42f02d2a3f09aa25ffc35fb9dc1466a3b37e86c8599eb19dd"
+   "bytes": 10348813,
+   "sha256": "8446a1e289abbce6aa4c0d3a35d02218fdb24c081d536adc5a35d7f4535458b0"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10347872,
-   "sha256": "cff9f8001e09c0286300092eefa308939874e942c1a328c0dab00b9156e3ec78"
+   "bytes": 10348812,
+   "sha256": "28db8efff3a052bd6e2cf7441a10b730a9af11f76399aa9b857b113bbcf46d81"
   }
  ],
- "summary": "The DSL page shows the CRC errors of the last 24 hours. Encrypted DNS and NextDNS use about 3 MB less memory together."
+ "summary": "Factory reset also removes what add-ons left behind. Includes the r42 changes: CRC errors of the last 24 hours on the DSL page and about 3 MB less memory for encrypted DNS with NextDNS."
 }

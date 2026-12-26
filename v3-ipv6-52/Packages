@@ -1,26 +1,26 @@
 Package: hg633-core
-Version: 1.1798318958.0b16bd4806c7
+Version: 1.1798322917.7c48c8fbb1c0
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Essential: yes
 Description: LuCI & shared services. LuCI theme, management interface, settings and signed package manager.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1798318958.0b16bd4806c7/hg633-core_1.1798318958.0b16bd4806c7_arm.ipk
-Size: 871978
-SHA256sum: 1f29c0044af0eeff951ae51ceee82f24086a432c33e658e1c20a5223c617adc4
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-core-1.1798322917.7c48c8fbb1c0/hg633-core_1.1798322917.7c48c8fbb1c0_arm.ipk
+Size: 872130
+SHA256sum: c444de334e1f0df8f479442884c09b6c0297d7087c12935580d02f9f4398e9ea
 
 Package: hg633-network
-Version: 1.1798318958.7087ea86f633
+Version: 1.1798322917.e1901e013028
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1)
 Description: Network & Firewall. WAN, LAN, firewall, MSS, offload and network diagnostics.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-network-1.1798318958.7087ea86f633/hg633-network_1.1798318958.7087ea86f633_arm.ipk
-Size: 510230
-SHA256sum: c5de1710a76189d2dcd323ed1bc15debad648fdd5987ce95d5b0d9496d30dbc6
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-network-1.1798322917.e1901e013028/hg633-network_1.1798322917.e1901e013028_arm.ipk
+Size: 510456
+SHA256sum: 11b72f429c5d6f94ddde8d30ad669ce415c1e15f8a7fced12aaa5daa499656b9
 
 Package: hg633-wifi
 Version: 1.1796843975.0964a34d8217
@@ -35,16 +35,16 @@ Size: 46642
 SHA256sum: 60e3d8006121f92d4be7b5e27fef8b6c36f0140385b855bc762638b97538d42f
 
 Package: hg633-dsl
-Version: 1.1798318958.7b796c8af31e
+Version: 1.1798322917.d18787dfc7e9
 Architecture: arm
 Maintainer: HG633 Port maintainers
 Section: net
 Priority: optional
 Depends: hg633-core (>= 1), hg633-network (>= 1)
 Description: DSL & SNR. DSL statistics, SNR controls and DSL WAN integration; vendor DSP firmware remains in the base image.
-Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-dsl-1.1798318958.7b796c8af31e/hg633-dsl_1.1798318958.7b796c8af31e_arm.ipk
-Size: 43148
-SHA256sum: 84547d674abd12e4abfa46cc729b965980590042959828936943a2fed85adcc1
+Filename: https://github.com/ozgunokan/HG633-Packages/releases/download/hg633-dsl-1.1798322917.d18787dfc7e9/hg633-dsl_1.1798322917.d18787dfc7e9_arm.ipk
+Size: 43602
+SHA256sum: 23e6b0b1a113f7e6a2a18aabdb6b506f2fb5c4c88bddf24fadabe0e851ac3e46
 
 Package: hg633-sqm
 Version: 1.1796759352.b312cc92e4bd

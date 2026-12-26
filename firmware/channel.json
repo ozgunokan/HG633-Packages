@@ -1,21 +1,21 @@
 {
  "schema": 1,
- "release": "clean-52-candidate-20261226-r44",
- "tag": "clean-52-candidate-20261226-r44",
- "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261226-r44",
+ "release": "clean-52-candidate-20261227-r45",
+ "tag": "clean-52-candidate-20261227-r45",
+ "notes": "https://github.com/ozgunokan/HG633-OpenWRT-Port/releases/tag/clean-52-candidate-20261227-r45",
  "packages": [
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #49 SMP PREEMPT Sat Oct 24 21:19:01 +03 2026",
    "name": "HG633-clean-52-from49.bin",
-   "bytes": 10409872,
-   "sha256": "833ecc3c0c8a889b0c69f0c688cdef29ffd35ee5cb7d8a8b7d3a691d26447a20"
+   "bytes": 10413071,
+   "sha256": "0c42c03ad680ced58f8fa0a50b35757259ea4f5e4e1558985f1079ac335965ab"
   },
   {
    "kernel": "Linux version 2.6.30 (dragon@dragon-virtual-machine) (gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) ) #52 SMP PREEMPT Wed Nov 4 08:15:09 +03 2026",
    "name": "HG633-clean-52-from52.bin",
-   "bytes": 10409871,
-   "sha256": "6732c64daefaee62568589ee6cd5e384b5131a239454e8d41753f3baf35ed875"
+   "bytes": 10413070,
+   "sha256": "473c53091b5346d0fe819c63677575bb5c64ad6c75a960f50e45dca00f121f3d"
   }
  ],
- "summary": "Current SSH programs connect without extra options; SSH keys added on the Administration page work, also Ed25519. The DSL SNR target is saved directly and no longer goes back to Auto. Restart works for PPPoE also when IPv6 is on. Very old SSH programs must be updated."
+ "summary": "DSL VLAN can be changed without a restart, WAN errors show their reason, update from the OpenWrt app fixed"
 }
